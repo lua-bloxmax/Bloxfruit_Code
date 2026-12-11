@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BloxFruit Codes Today – 4 Free Rewards Every Day</title>
+<meta name="description" content="Today's working codes for the BloxFruit Roblox game. 4 new codes with free rewards every day. Resets at midnight PH time.">
+<meta name="theme-color" content="#050a1f">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Outfit:wght@400;600;800;900&family=JetBrains+Mono:wght@800&display=swap" rel="stylesheet">
+<!-- ===== MONETAG: paste your site-verification / Multitag script here ===== -->
+
+<style>
+  :root{
+    --bg:#050a1f; --glass:rgba(14,24,64,.62); --line:rgba(120,170,255,.2);
+    --txt:#eef3ff; --mut:#93a4d6; --gold:#ffc83d; --orange:#ff7a1a; --cyan:#4fd8ff; --green:#3ee0a0; --pink:#ff4fd8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Outfit,system-ui,sans-serif;color:var(--txt);background:var(--bg);overflow-x:hidden;padding-bottom:86px}
+  @property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+
+  /* ---------- Background ---------- */
+  .bg{position:fixed;inset:0;z-index:-3;
+      background:radial-gradient(ellipse 90% 55% at 50% -5%,#2346c9 0%,transparent 60%),
+                 radial-gradient(ellipse 60% 50% at -10% 100%,#0e2a8a 0%,transparent 60%),
+                 radial-gradient(ellipse 60% 50% at 110% 70%,#4a1590 0%,transparent 55%),var(--bg)}
+  .bg.custom{background-size:cover;background-position:center}
+  .bg.custom::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,31,.5),rgba(5,10,31,.94))}
+  .grid{position:fixed;left:-50%;right:-50%;bottom:0;height:55vh;z-index:-2;pointer-events:none;
+        background-image:linear-gradient(rgba(79,216,255,.15) 1px,transparent 1px),linear-gradient(90deg,rgba(79,216,255,.15) 1px,transparent 1px);
+        background-size:52px 52px;transform:perspective(500px) rotateX(62deg);transform-origin:50% 100%;
+        -webkit-mask-image:linear-gradient(to top,#000,transparent 85%);mask-image:linear-gradient(to top,#000,transparent 85%);animation:gridmove 5s linear infinite}
+  @keyframes gridmove{to{background-position:0 52px}}
+  canvas#fx{position:fixed;inset:0;z-index:-1;pointer-events:none}
+  .wrap{max-width:620px;margin:0 auto;padding:26px 14px 30px}
+
+  /* ---------- Hero ---------- */
+  header{text-align:center;margin-bottom:18px}
+  .logo{font-family:Bangers,Impact,sans-serif;line-height:.9;letter-spacing:2px;position:relative;display:inline-block}
+  .logo .l1{display:block;font-size:clamp(56px,16vw,88px);
+        background:linear-gradient(180deg,#fff7c2,var(--gold) 45%,var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent;
+        filter:drop-shadow(0 5px 0 #7a2a00) drop-shadow(0 0 22px rgba(255,140,40,.5))}
+  .logo .l1 .b{background:linear-gradient(180deg,#f0fdff,var(--cyan) 55%,#1c6dff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .logo .l2{display:block;margin-top:6px;font-size:clamp(24px,7vw,36px);letter-spacing:6px;color:#fff;text-shadow:0 0 12px rgba(79,216,255,.9),0 3px 0 #1a3a99}
+  .logo::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);
+        mix-blend-mode:overlay;animation:sweep 3.5s ease-in-out infinite;pointer-events:none}
+  @keyframes sweep{0%{transform:translateX(-120%)}60%,100%{transform:translateX(120%)}}
+  .tag{margin-top:12px;font-size:15px;color:#cdd8ff;font-weight:600}
+  .tag strong{color:var(--gold)}
+
+
+  .chips{margin-top:16px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+  .pill{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;font-weight:800;font-size:13px;
+        background:rgba(5,10,31,.65);border:1px solid var(--line);color:var(--mut)}
+  .pill b{color:#fff;font-family:"JetBrains Mono",monospace;transition:transform .25s;display:inline-block}
+  .pill b.bump{transform:scale(1.3)}
+  .pill.upd{color:var(--green);border-color:rgba(62,224,160,.45);background:rgba(62,224,160,.1)}
+  .pill.lv{color:#ff7b7b;border-color:rgba(255,90,90,.45)}
+  .dot{width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor;animation:pulse 1.3s infinite}
+  .live{display:none}.live.on{display:inline-flex}
+  @keyframes pulse{50%{opacity:.25}}
+
+  /* ---------- Cards ---------- */
+  .card{background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+        border:1px solid var(--line);border-radius:22px;padding:18px;margin-bottom:16px;
+        box-shadow:0 14px 50px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.07)}
+  .card.hot{position:relative;border:0;isolation:isolate}
+  .card.hot::before{content:"";position:absolute;inset:-2px;border-radius:24px;z-index:-2;
+        background:conic-gradient(from var(--a),var(--cyan),var(--gold),var(--orange),var(--pink),var(--cyan));animation:spin 4s linear infinite}
+  .card.hot::after{content:"";position:absolute;inset:0;border-radius:22px;z-index:-1;background:#0b1438}
+  @keyframes spin{to{--a:360deg}}
+  .head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:10px;flex-wrap:wrap}
+  h2{font-family:Bangers,Impact,sans-serif;font-size:28px;letter-spacing:1.5px;color:var(--gold);text-shadow:0 3px 0 #6a2500;
+     display:flex;align-items:center;gap:10px}
+  h2::before{content:"";width:6px;height:24px;border-radius:3px;background:linear-gradient(180deg,var(--cyan),#1c6dff);box-shadow:0 0 10px var(--cyan)}
+  .lead{color:var(--mut);font-size:14px;margin:-6px 0 14px;line-height:1.5}
+
+  .timer{display:flex;gap:5px;align-items:center}
+  .t{background:rgba(5,10,31,.8);border:1px solid var(--line);border-radius:10px;padding:5px 8px;text-align:center;min-width:46px}
+  .t b{display:block;font-family:"JetBrains Mono",monospace;font-size:18px;color:var(--cyan);text-shadow:0 0 8px rgba(79,216,255,.6)}
+  .t small{color:var(--mut);font-size:9px;letter-spacing:1px}
+  .colon{color:var(--cyan);font-weight:900;animation:pulse 1s infinite}
+
+  /* ---------- Code rows ---------- */
+  .codes{display:grid;gap:12px}
+  .code{position:relative;display:flex;align-items:center;gap:10px;padding:12px 34px 12px 12px;border-radius:16px;
+        background:linear-gradient(135deg,rgba(79,216,255,.1),rgba(255,255,255,.03));border:1px solid var(--line);
+        overflow:hidden;animation:pop .55s cubic-bezier(.2,1.4,.4,1) both;transition:transform .2s,box-shadow .2s,border-color .2s}
+  .code::after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--rc)}
+  .code:hover{transform:translateY(-2px);border-color:var(--rc);box-shadow:0 10px 26px rgba(0,0,0,.35)}
+  .code:nth-child(2){animation-delay:.08s}.code:nth-child(3){animation-delay:.16s}.code:nth-child(4){animation-delay:.24s}
+  @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.96)}}
+  .code::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.1) 50%,transparent 70%);
+        transform:translateX(-100%);animation:shine 4.5s infinite;pointer-events:none}
+  @keyframes shine{60%,100%{transform:translateX(100%)}}
+  .code.copied{border-color:var(--green);box-shadow:0 0 0 2px var(--green),0 0 26px rgba(62,224,160,.4)}
+  .new{position:absolute;top:8px;right:-26px;transform:rotate(35deg);background:linear-gradient(90deg,var(--pink),var(--orange));
+       color:#fff;font:900 9px Outfit,sans-serif;letter-spacing:1px;padding:2px 28px;box-shadow:0 2px 6px rgba(0,0,0,.4);z-index:2}
+  .num{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-family:Bangers,Impact,sans-serif;font-size:20px;
+       background:linear-gradient(180deg,#ffe07a,var(--orange));color:#3a1400;box-shadow:0 3px 0 #8a3500}
+  .info{flex:1;min-width:0;display:flex;align-items:center;gap:10px}
+  .val{flex:1;text-align:center;font-family:"JetBrains Mono",monospace;font-size:clamp(14px,4.2vw,22px);letter-spacing:1px;color:#fff;white-space:nowrap;
+       background:rgba(5,10,31,.75);border:1.5px dashed rgba(255,200,61,.5);border-radius:10px;padding:7px 8px;text-shadow:0 0 10px rgba(79,216,255,.5)}
+  .copy{flex:none;border:0;cursor:pointer;padding:11px 16px;border-radius:9px;font:900 12px Outfit,sans-serif;letter-spacing:1px;
+        background:linear-gradient(180deg,#8ff0ff,var(--cyan));color:#02233a;box-shadow:0 3px 0 #0a6a8a;transition:.12s}
+  .copy:active{transform:translateY(2px);box-shadow:0 1px 0 #0a6a8a}
+  .copy.done{background:linear-gradient(180deg,#9dffd6,var(--green));box-shadow:0 3px 0 #0a7a52;color:#002417}
+  .reward{flex:none;width:92px;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding:8px 6px;margin-left:2px;
+          border-radius:12px;background:linear-gradient(180deg,color-mix(in srgb,var(--rc) 22%,transparent),rgba(5,10,31,.6));border:1.5px solid var(--rc);
+          box-shadow:0 0 16px var(--rg)}
+  .rlab{font-size:8.5px;font-weight:900;letter-spacing:1.5px;color:var(--mut)}
+  .rname{font-size:12.5px;font-weight:900;line-height:1.1;color:#fff;text-transform:uppercase}
+  .rar{font-size:9px;font-weight:900;letter-spacing:1px;text-transform:uppercase;color:var(--rc)}
+
+  .all{width:100%;margin-top:14px;padding:15px;border:0;border-radius:15px;cursor:pointer;
+       font:900 16px Outfit,sans-serif;letter-spacing:1px;color:#3a1400;background:linear-gradient(180deg,#fff0a0,var(--gold) 40%,var(--orange));
+       box-shadow:0 6px 0 #8a3500,0 0 30px rgba(255,150,40,.35);transition:.12s}
+  .all:active{transform:translateY(4px);box-shadow:0 2px 0 #8a3500}
+
+  /* ---------- Steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .step{background:rgba(5,10,31,.55);border:1px solid var(--line);border-radius:14px;padding:12px;font-size:14px;color:#d4ddff;line-height:1.4}
+  .step b{display:block;font-family:Bangers,Impact,sans-serif;font-size:13px;color:var(--cyan);letter-spacing:2px;margin-bottom:4px}
+  .step strong{color:#fff}
+
+  /* ---------- Reward pool ---------- */
+  .tabs{display:flex;gap:8px;margin-bottom:12px}
+  .tab{flex:1;padding:10px;border-radius:12px;border:1px solid var(--line);background:rgba(5,10,31,.55);color:var(--mut);
+       font:900 13px Outfit,sans-serif;letter-spacing:1px;cursor:pointer}
+  .tab.on{background:linear-gradient(180deg,#8ff0ff,var(--cyan));color:#02233a;border-color:transparent}
+  .pool{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
+  .item{background:linear-gradient(180deg,color-mix(in srgb,var(--rc) 18%,transparent),rgba(5,10,31,.6));border:1px solid var(--rc);border-left:4px solid var(--rc);border-radius:12px;padding:12px 8px;text-align:center;transition:.2s;display:flex;flex-direction:column;gap:4px}
+  .item:hover{border-color:var(--rc);transform:translateY(-2px)}
+  .item .rname{font-size:11px}
+
+  /* ---------- Expired ---------- */
+  details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"";width:10px;height:10px;border-right:3px solid var(--mut);border-bottom:3px solid var(--mut);transform:rotate(45deg);transition:.2s;margin-right:6px}
+  details[open] summary::after{transform:rotate(225deg)}
+  .exp{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+  .exp td{padding:8px 4px;border-bottom:1px solid var(--line);color:var(--mut)}
+  .exp td.c{font-family:"JetBrains Mono",monospace;text-decoration:line-through}
+  .exp td.d{text-align:right;white-space:nowrap}
+
+  /* ---------- FAQ ---------- */
+  .faq details{border-bottom:1px solid var(--line);padding:12px 0}
+  .faq details:last-child{border:0}
+  .faq summary{font-weight:800;font-size:15px}
+  .faq p{color:var(--mut);font-size:14px;line-height:1.6;margin-top:8px}
+
+  .ad{min-height:90px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+  footer{text-align:center;color:var(--mut);font-size:12px;margin-top:22px;line-height:1.7}
+
+  .bar{position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+       background:linear-gradient(180deg,transparent,rgba(5,10,31,.95) 35%);z-index:5}
+  .play{display:flex;justify-content:center;align-items:center;gap:10px;max-width:620px;margin:0 auto;padding:15px;border-radius:15px;text-decoration:none;
+        font:900 17px Outfit,sans-serif;letter-spacing:1px;color:#002417;background:linear-gradient(180deg,#a5ffd9,var(--green));
+        box-shadow:0 5px 0 #0a7a52,0 0 30px rgba(62,224,160,.35);animation:glow 2s ease-in-out infinite}
+  .play::before{content:"";border-left:13px solid #002417;border-top:8px solid transparent;border-bottom:8px solid transparent}
+  @keyframes glow{50%{box-shadow:0 5px 0 #0a7a52,0 0 46px rgba(62,224,160,.6)}}
+  .toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,40px);opacity:0;background:var(--green);color:#002417;
+         font-weight:900;padding:12px 22px;border-radius:12px;transition:.3s;box-shadow:0 10px 30px rgba(0,0,0,.45);z-index:9}
+  .toast.show{transform:translate(-50%,0);opacity:1}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="bg" id="bg"></div>
+<div class="grid"></div>
+<canvas id="fx"></canvas>
+
+<div class="wrap">
+  <header>
+    <div class="logo"><span class="l1"><span class="b">BLOX</span>FRUIT</span><span class="l2">DAILY CODES</span></div>
+    <p class="tag"><strong>4 free codes every day</strong> with free in-game rewards</p>
+    <div class="chips">
+      <span class="pill upd"><span class="dot"></span><span id="today">Updated today</span></span>
+      <span class="pill lv live" id="liveP"><span class="dot"></span><b id="liveN">0</b>&nbsp;online</span>
+      <span class="pill live" id="viewsP"><b id="viewsN">0</b>&nbsp;views</span>
+    </div>
+  </header>
+
+  <!-- ===== MONETAG ZONE #1 ===== -->
+  <div class="ad"></div>
+
+  <div class="card hot">
+    <div class="head">
+      <h2>Today's Codes</h2>
+      <div class="timer">
+        <div class="t"><b id="h">00</b><small>HRS</small></div><span class="colon">:</span>
+        <div class="t"><b id="m">00</b><small>MIN</small></div><span class="colon">:</span>
+        <div class="t"><b id="s">00</b><small>SEC</small></div>
+      </div>
+    </div>
+    <p class="lead">These codes expire when the timer hits zero. Redeem them before midnight!</p>
+    <div class="codes" id="codes"></div>
+    <button class="all" id="copyAll">COPY ALL 4 CODES</button>
+  </div>
+
+  <div class="card">
+    <h2 style="margin-bottom:12px">How to Redeem</h2>
+    <div class="steps">
+      <div class="step"><b>STEP 1</b>Launch <strong>BloxFruit</strong> on Roblox</div>
+      <div class="step"><b>STEP 2</b>Tap the <strong>Codes</strong> button on the side menu</div>
+      <div class="step"><b>STEP 3</b>Paste a code and hit <strong>Redeem</strong></div>
+      <div class="step"><b>STEP 4</b>Come back tomorrow for <strong>4 new codes</strong></div>
+    </div>
+  </div>
+
+  <!-- ===== MONETAG ZONE #2 ===== -->
+  <div class="ad"></div>
+
+
+  <div class="card">
+    <details>
+      <summary><h2>Expired Codes</h2></summary>
+      <table class="exp" id="old"></table>
+    </details>
+  </div>
+
+  <div class="card faq">
+    <h2 style="margin-bottom:4px">FAQ</h2>
+    <details><summary>When do new codes come out?</summary><p>Every day at 12:00 AM Philippine time. The timer above shows exactly how long until the next reset.</p></details>
+    <details><summary>Can I redeem the same code twice?</summary><p>No. Each code works once per account, but all 4 daily codes can be redeemed.</p></details>
+    <details><summary>My code says expired. What happened?</summary><p>Codes from yesterday still work for a short grace period, but older codes stop working. Grab today's codes above.</p></details>
+    <details><summary>What do the codes give?</summary><p>Each code gives a free in-game reward. You will see what you got right after you redeem it in the game.</p></details>
+  </div>
+
+  <footer>
+    Codes site for the BloxFruit Roblox game, made by its developer.<br>
+    Not affiliated with Roblox Corporation or Blox Fruits / Gamer Robot.
+  </footer>
+</div>
+
+<div class="bar"><a class="play" id="play" href="#" target="_blank" rel="noopener">PLAY BLOXFRUIT NOW</a></div>
+<div class="toast" id="toast">Copied!</div>
+
+<script>
+/* ================= CONFIG ================= */
+const GAME_URL = "https://www.roblox.com/games/YOUR_PLACE_ID"; // link ng game mo
+const SALT     = "CHANGE-ME-SECRET";  // DAPAT kapareho ng SALT sa Roblox script
+const TZ_OFFSET_HOURS = 8;            // PH time
+const CODES_PER_DAY = 4;              // code 1-2 = fruit, code 3-4 = gamepass
+
+// DAPAT pareho ang ayos (order) at pangalan sa Roblox script
+const FRUITS = [
+  { name: "Ember Fruit",  rarity: "Rare" },
+  { name: "Frost Fruit",  rarity: "Rare" },
+  { name: "Storm Fruit",  rarity: "Legendary" },
+  { name: "Tide Fruit",   rarity: "Uncommon" },
+  { name: "Quartz Fruit", rarity: "Legendary" },
+  { name: "Void Fruit",   rarity: "Mythical" },
+  { name: "Solar Fruit",  rarity: "Mythical" },
+  { name: "Venom Fruit",  rarity: "Rare" },
+  { name: "Jungle Fruit", rarity: "Uncommon" },
+];
+const PASSES = [
+  { name: "2x Money",     rarity: "Gamepass" },
+  { name: "2x XP",        rarity: "Gamepass" },
+  { name: "VIP",          rarity: "Gamepass" },
+  { name: "2x Luck",      rarity: "Gamepass" },
+  { name: "+1 Storage",   rarity: "Gamepass" },
+];
+const RARITY = { Uncommon:"#5ad06a", Rare:"#4fa8ff", Legendary:"#c46bff", Mythical:"#ff4f6a", Gamepass:"#ffc83d" };
+
+// Live users + views (Firebase Realtime Database). null = nakatago
+const FIREBASE_CONFIG = null;
+const BG_IMAGE = "";  // optional background image ng sarili mong game
+/* ========================================== */
+
+// --- Code + reward algorithm (same math as the Luau version) ---
+function fnv1a(str){let h=2166136261>>>0;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)>>>0}return h>>>0}
+function xorshift(x){x^=x<<13;x>>>=0;x^=x>>>17;x^=x<<5;x>>>=0;return x>>>0}
+const CH="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";
+function makeCode(d,n){let x=fnv1a(SALT+"|"+d+"|"+n)||1,o="";for(let i=0;i<12;i++){x=xorshift(x);o+=CH[x%36]}return o}
+function pickIndex(d,n,len){return xorshift(fnv1a(SALT+"|"+d+"|"+n+"|r")||1)%len}
+function rewardFor(d,n){                  // n = 1..4
+  const pool=n<=2?FRUITS:PASSES, first=n<=2?1:3;
+  let i=pickIndex(d,n,pool.length);
+  if(n!==first && i===pickIndex(d,first,pool.length)) i=(i+1)%pool.length; // walang duplicate sa isang araw
+  return pool[i];
+}
+function localDate(back=0){return new Date(Date.now()+TZ_OFFSET_HOURS*3600e3-back*86400e3).toISOString().slice(0,10)}
+
+// --- UI ---
+const $=id=>document.getElementById(id);
+const toast=$("toast");
+function showToast(t){toast.textContent=t;toast.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(()=>toast.classList.remove("show"),1800)}
+async function copy(text){try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove()}}
+const rc=r=>RARITY[r.rarity]||"#fff";
+
+let today="",current=[];
+function render(){
+  const d=localDate();
+  if(d!==today){
+    today=d;
+    current=Array.from({length:CODES_PER_DAY},(_,i)=>({code:makeCode(d,i+1),r:rewardFor(d,i+1)}));
+    const box=$("codes");box.innerHTML="";
+    current.forEach(({code,r},i)=>{
+      const el=document.createElement("div");el.className="code";
+      el.style.setProperty("--rc",["#4fd8ff","#ffc83d","#3ee0a0","#ff4fd8"][i%4]);
+      el.innerHTML=`<div class="new">NEW</div><div class="num">${i+1}</div>
+        <div class="info"><div class="val">${code}</div><button class="copy">COPY</button></div>`;
+      const btn=el.querySelector(".copy");
+      btn.onclick=async()=>{await copy(code);btn.textContent="COPIED";btn.classList.add("done");el.classList.add("copied");burst(btn);showToast("Code "+(i+1)+" copied! Paste it in the game.");
+        setTimeout(()=>{btn.textContent="COPY";btn.classList.remove("done");el.classList.remove("copied")},1600)};
+      box.appendChild(el);
+    });
+    $("today").textContent="Updated "+new Date(d+"T00:00:00Z").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"});
+    const tbl=$("old");tbl.innerHTML="";
+    for(let b=1;b<=3;b++){const od=localDate(b);for(let n=1;n<=CODES_PER_DAY;n++)tbl.insertAdjacentHTML("beforeend",`<tr><td class="c">${makeCode(od,n)}</td><td class="d">${od}</td></tr>`)}
+  }
+  const left=86400e3-((Date.now()+TZ_OFFSET_HOURS*3600e3)%86400e3),p=n=>String(n).padStart(2,"0");
+  $("h").textContent=p(Math.floor(left/3600e3));$("m").textContent=p(Math.floor(left/60e3)%60);$("s").textContent=p(Math.floor(left/1e3)%60);
+}
+render();setInterval(render,1000);
+$("copyAll").onclick=async e=>{await copy(current.map(c=>c.code).join("\n"));burst(e.target);showToast("All "+CODES_PER_DAY+" codes copied!")};
+$("play").href=GAME_URL;
+if(BG_IMAGE){const bg=$("bg");bg.classList.add("custom");bg.style.backgroundImage=`url("${BG_IMAGE}")`}
+
+
+// --- Real live users + views (Firebase) ---
+if(FIREBASE_CONFIG){
+  const load=src=>new Promise((ok,no)=>{const e=document.createElement("script");e.src=src;e.onload=ok;e.onerror=no;document.head.appendChild(e)});
+  const V="https://www.gstatic.com/firebasejs/10.12.2/";
+  load(V+"firebase-app-compat.js").then(()=>load(V+"firebase-database-compat.js")).then(()=>{
+    firebase.initializeApp(FIREBASE_CONFIG);const db=firebase.database();
+    const fmt=n=>Number(n||0).toLocaleString("en-US"),bump=el=>{el.classList.add("bump");setTimeout(()=>el.classList.remove("bump"),250)};
+    const me=db.ref("presence").push();
+    db.ref(".info/connected").on("value",s=>{if(s.val()){me.onDisconnect().remove();me.set(firebase.database.ServerValue.TIMESTAMP)}});
+    db.ref("presence").on("value",s=>{const el=$("liveN");el.textContent=fmt(s.numChildren());bump(el)});
+    db.ref("views").transaction(v=>(v||0)+1);
+    db.ref("views").on("value",s=>{const el=$("viewsN");el.textContent=fmt(s.val());bump(el)});
+    $("liveP").classList.add("on");$("viewsP").classList.add("on");
+  }).catch(e=>console.warn("Live counter off:",e));
+}
+
+// --- FX: lightning + sparkles + copy bursts ---
+const cv=$("fx"),ctx=cv.getContext("2d");let W,H,bolts=[],parts=[],sparks=[];
+const size=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight};size();addEventListener("resize",size);
+for(let i=0;i<40;i++)sparks.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.8+.4,v:Math.random()*.4+.15,p:Math.random()*6});
+function burst(elm){const b=elm.getBoundingClientRect(),cols=["#ffc83d","#4fd8ff","#3ee0a0","#ff4fd8","#fff"];
+  for(let i=0;i<26;i++){const a=Math.random()*Math.PI*2,s=Math.random()*5+2;parts.push({x:b.left+b.width/2,y:b.top+b.height/2,vx:Math.cos(a)*s,vy:Math.sin(a)*s-2,l:1,c:cols[i%5],r:Math.random()*3+2})}}
+function bolt(){const pts=[];let x=Math.random()*W,y=-20;while(y<H*(.35+Math.random()*.4)){pts.push([x,y]);x+=(Math.random()-.5)*60;y+=18+Math.random()*28}bolts.push({pts,life:1})}
+(function frame(t){
+  ctx.clearRect(0,0,W,H);
+  for(const s of sparks){s.y-=s.v;if(s.y<-5){s.y=H+5;s.x=Math.random()*W}ctx.globalAlpha=.35+.35*Math.sin(t/600+s.p);ctx.fillStyle="#bfe9ff";ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,7);ctx.fill()}
+  ctx.globalAlpha=1;if(Math.random()<.01)bolt();
+  bolts=bolts.filter(b=>(b.life-=.04)>0);
+  for(const b of bolts){ctx.beginPath();b.pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.shadowColor="#4fd8ff";ctx.shadowBlur=20;
+    ctx.strokeStyle=`rgba(140,220,255,${b.life*.8})`;ctx.lineWidth=2;ctx.stroke();ctx.strokeStyle=`rgba(255,255,255,${b.life})`;ctx.lineWidth=.8;ctx.stroke();ctx.shadowBlur=0}
+  parts=parts.filter(p=>(p.l-=.022)>0);for(const p of parts){p.x+=p.vx;p.y+=p.vy;p.vy+=.18;ctx.globalAlpha=p.l;ctx.fillStyle=p.c;ctx.fillRect(p.x,p.y,p.r,p.r)}
+  ctx.globalAlpha=1;requestAnimationFrame(frame);
+})(0);
+</script>
+<!-- ===== MONETAG: popunder / vignette scripts go here (optional) ===== -->
+</body>
+</html>
